@@ -10,6 +10,7 @@
   - [Gallery Use](#gallery-use)
   - [Image Prompt Questions](#image-prompt-questions)
   - [Text Prompt Questions](#text-prompt-questions)
+  - [Error Messages](#error-messages)
 
 
 ## DMing the Bot
@@ -96,7 +97,7 @@ A: You can generate 3 images at once. If you start more jobs you'll get a messag
 
 **Q: How do I invite someone?**
 
-A: In a bot channel, type `/invite`.  It will create a one-time use link for you to copy and send to the person you want to invite.  Don't lose it!  It's safest to do this in your DM channel with the bot, if you are a subscriber.
+A: In a bot channel, type `/invite`.  It will create a one-time use link for you to copy and send to the person you want to invite.  Don't lose it! It will expire after 24 hours.
 
 [See an invite2.gif.](https://cdn.discordapp.com/attachments/961148616884506674/973955120721174538/invite2.gif)
 
@@ -109,9 +110,18 @@ A: In a bot channel, type `/invite`.  It will create a one-time use link for you
 
 A: React to your image with :envelope: and it will send you the separate images in DM. You can then change the resolution using a program on your computer. 
 
+**Q How can I prevent preview and upscale to add too much details?
+
+A: You can use `--stop 80` adn replace `80` with the % you want to stop at. Use `--uplight` for the upscale to add less details.
+
 **Q: Is there any way to upscale an image and get the video of the process/final result using the --video command**
 
 A: We don't support videos for upscaling yet.
+
+**Q: I don't see the Max upscale option.
+
+A: This feature is only available in /fast mode and when --w and --h are under 512
+
 
 
 ## Seeds
@@ -145,7 +155,7 @@ A: The gpus we use have a finite amount of memory, larger images means each one 
 
 **Q: Where is the gallery?**
 
-Go to [https://gallery.midjourney.com/](https://gallery.midjourney.com/).
+Go to [https://www.midjourney.com/app/](https://www.midjourney.com/app/).
 
 **Q: Is there a way to save all my images at once?**
 
@@ -223,3 +233,21 @@ Use `::` between prompts for a hard separator as describe in the answer above.
 **Q: What is the length limit for prompts?**
 
 A: Anything over around 60 words will not affect the output, so don't write a novel. (It must stay under 6000 characters.)
+
+## Error messages
+
+**Q: "Job encountered an error, likely due to lack of memory"
+
+A: Try using --w and --h as multiple of 64 and under 1024, e.g. `--w 256 --h 320`
+
+**Q: "Cannot send messages to this user" when trying to DM the bot
+
+A: Go to Discord privacy settings for this server and toggle this on: https://cdn.discordapp.com/attachments/958069758211797092/979275401249574952/unknown.png
+
+**Q "Interaction Failed"
+
+A: The job will still go through, but it will not show the intermediate images.
+
+**Q "Server has reached limit of active threads"
+
+A: We reached the max number of thread we can create in the server. it will be possible to add new threads when older threads will archive. In the meantime, feel free to work in DM.
