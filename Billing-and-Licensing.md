@@ -33,7 +33,9 @@ There are 2 plans: Basic and Standard. Both can add a Private Power option for 2
  - Fast mode is enabled for new subscribers but you can switch between /relax or /fast at any time.
 
 ### Private Power Option
- - All plan can work in DM. The Private Power option also hides your images and prompts for the gallery
+ - All plans can work in Direct Messages with the Midjourney Bot. The Private Power option also hides your images and prompts from the gallery.
+
+If you have recently subscribed to Private Powers you will need to log out then back in on the website, to see the publish/unpublish buttons.
 
 ### Incremental billing
  - Both plan can pay for more fast mode with incremental billing
