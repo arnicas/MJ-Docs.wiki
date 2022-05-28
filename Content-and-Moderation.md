@@ -47,3 +47,5 @@ When we ask you to move to a thread, it usually means we're trying to let you ex
 No one wants to have long DM convos or arguments about the rules.  We're mostly volunteers.  Take your feedback to the feedback channels and don't send DMs to moderators unless they initiated the discussion about your content.
 
 
+
+
