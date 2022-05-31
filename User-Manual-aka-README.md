@@ -74,6 +74,8 @@ command might contain several things, like an image URL, some weights, other swi
 
 `--sameseed` — Set the same seed across all images of the resulting grid
 
+`--aspect` - Set an aspect ratio size relationship, such as `16:9` instead of requiring you to do math
+
 **Size shortcuts**
 
 `--wallpaper`: `--w 1920 --h 1024 --hd`
@@ -136,6 +138,6 @@ Watch out for prompts such as `/imagine hot dog animal::-1`, as this will send t
 
 `/prefer option list` — This will list your currently set personal options. You may keep a maximum of 20 personal options.
 
-#### Deprecated: May Want To Avoid
+### Deprecated: May Want To Avoid
 
 `--hq` `--newclip` `--nostretch` `--beta` `/pixels`
