@@ -74,7 +74,7 @@ command might contain several things, like an image URL, some weights, other swi
 
 `--sameseed` — Set the same seed across all images of the resulting grid
 
-`--aspect` - Set an aspect ratio size relationship, such as `16:9` instead of requiring you to do math
+`--aspect` - Set a desired aspect ratio, instead of manually setting height and width with --h and --w. Try `--aspect 16:9` for example, to get a 16:9 aspect ratio (~448x256). (Shortcut `--ar`.)
 
 **Size shortcuts**
 
@@ -91,6 +91,8 @@ command might contain several things, like an image URL, some weights, other swi
 `--mp`: `--w 320 --h 448`
 
 `--lp`: `--w 512 --h 768 --hd`
+
+`--ar`: `--aspect`
 
 
 ### Emoji Responses to Generation Output
