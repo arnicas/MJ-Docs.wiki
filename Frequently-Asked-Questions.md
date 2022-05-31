@@ -122,7 +122,7 @@ A: This feature is only available in /fast mode and when --w and --h are under 5
 
 **Q: What is "Light Upscale Redo"?**
 
-This option redoes the upscaling, with a different algorithm which you may prefer.
+A: This option redoes the upscaling, with a different algorithm which you may prefer. (Less detail on upscale, usually.)
 
 
 ## Fast and Relaxed
@@ -160,7 +160,7 @@ A: Seed means that the random noise we add during the initialization of the gene
 
 **Q: Certain dimensions specified with —h y —w x will generate less images than the normal 4 (3 to 1), is there some reason for this?**
 
-A: The gpus we use have a finite amount of memory, larger images means each one takes up more memory so we have to generate less. 
+A: The gpus we use have a finite amount of memory, larger images means each one takes up more memory so we have to generate less.
 
 ## Gallery Use
 
